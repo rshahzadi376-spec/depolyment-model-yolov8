@@ -49,6 +49,15 @@ uploaded_file = st.file_uploader("Choose an image...", type=["jpg", "jpeg", "png
 
 if uploaded_file is not None:
     # Read the image file
+    uploaded_file = st.file_uploader(
+    "Upload Traffic Road Image",
+    type=["jpg", "jpeg", "png"]
+)
+
+if uploaded_file is not None:
+    image = Image.open(uploaded_file).convert("RGB")
+    st.image(image, caption="Uploaded Image", use_container_width=True)
+    st.success("Image uploaded successfully!")
     image = Image.open(uploaded_file)
     st.image(uploaded_file, caption="Uploaded Image", use_container_width=True)
 
