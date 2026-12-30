@@ -1,17 +1,21 @@
 
 import streamlit as st
-from ultralytics import YOLO
-from PIL import Image
 import numpy as np
-import cv2
-import yaml
+from PIL import Image
 from pathlib import Path
+import yaml
+import cv2
+from ultralytics import YOLO
 
 # Set page config
-st.set_page_config(page_title="YOLOv8 Object Detection App", layout="wide")
+st.set_page_config(
+    page_title="YOLOv8 Object Detection App",
+    layout="wide"
+)
 
 st.title("Traffic Road Object Detection with YOLOv8")
 st.write("Upload an image to detect objects like cars.")
+
 
 # Load the model
 @st.cache_resource
