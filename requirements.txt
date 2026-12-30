@@ -1,8 +1,6 @@
-
-ultralytics
 streamlit
+ultralytics
 opencv-python-headless
 pillow
-numpy
-torch
-matplotlib
+numpy<2
+
